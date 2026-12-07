@@ -1,7 +1,6 @@
 # Useful commands
 # upgrade tools to latest `mise upgrade --bump`
 [tools]
-biome = "latest"
 fzf = "latest"
 lazygit = "latest"
 neovim = "nightly"
