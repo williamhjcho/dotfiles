@@ -56,17 +56,17 @@ return {
   -- javascript/typescript & web general
   {
     mason = { 'astro-language-server' },
-    lsp = { 'tsc', 'tailwindcss', 'biome', 'astro' },
+    lsp = { 'tsc', 'tailwindcss', 'astro' },
     treesitter = { 'html', 'css', 'jsdoc', 'tsx', 'javascript', 'typescript' },
     formatters = {
-      css = { 'biome-check' },
-      javascript = { 'biome-check' },
-      javascriptreact = { 'biome-check' },
-      typescript = { 'biome-check' },
-      typescriptreact = { 'biome-check' },
+      css = { 'oxfmt' },
+      javascript = { 'oxfmt' },
+      javascriptreact = { 'oxfmt' },
+      typescript = { 'oxfmt' },
+      typescriptreact = { 'oxfmt' },
     },
     linters = {
-      typescript = { 'biomejs' },
+      typescript = { 'oxlint' },
     },
   },
   -- go
