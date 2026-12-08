@@ -17,6 +17,7 @@ return {
     formatters = {
       sh = { 'beautysh' },
       zsh = { 'beautysh' },
+      markdown = { 'oxfmt' },
     },
     linters = {
       -- sh = { 'shellcheck' },
