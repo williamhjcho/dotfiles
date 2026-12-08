@@ -51,7 +51,7 @@
       "src": "https://github.com/rafamadriz/friendly-snippets"
     },
     "gitsigns.nvim": {
-      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
+      "rev": "43522561d6c6db677c3fc45c875c9680247eee61",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "grug-far.nvim": {
@@ -115,7 +115,7 @@
       "src": "https://github.com/chrisgrieser/nvim-origami"
     },
     "nvim-treesitter": {
-      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
@@ -135,11 +135,11 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "sidekick.nvim": {
-      "rev": "3d80a47e6375f6d647c9695d3afea6fa1b3275df",
+      "rev": "eceeccc458b7ffc5fb90da431cfd8d7fa49e56e1",
       "src": "https://github.com/folke/sidekick.nvim"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "997300fbdfe5996eb6989c927df1ea064937406d",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "teide.nvim": {
