@@ -35,6 +35,8 @@ if ! has_session "$WORK"; then
 
     tmux new-window -d -t "$WORK:" -n "sinistros" -c "$WORK_DIR/tubarao"
 
+    tmux new-window -d -t "$WORK:" -n "metabase" -c "$WORK_DIR/metabase-mcp"
+
     tmux new-window -d -t "$WORK:" -n "others" -c "$WORK_DIR"
 
     tmux new-window -d -t "$WORK:" -n "experiments" -c "$WORK_DIR"
